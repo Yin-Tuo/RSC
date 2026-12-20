@@ -186,8 +186,7 @@ Cargo.lock
 
 ## 参考与致谢
 
-- [Cadre](https://github.com/Im-Midi/cadre)：用 Rust 编写的极简 Windows 屏幕录制工具。RSC 的「视频转换」窗口和转码逻辑参考并移植自该项目，感谢作者 [@Im-Midi](https://github.com/Im-Midi)（epage）的开源分享。
-- Cadre 采用 MIT License（Copyright (c) 2026 The Cadre Authors），许可原文见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- [Cadre](https://github.com/Im-Midi/cadre)：用 Rust 编写的极简 Windows 屏幕录制工具。RSC 的「视频转换」窗口和转码逻辑参考并移植自该项目。
 
 ## 许可
 
