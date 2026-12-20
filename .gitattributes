@@ -1,0 +1,2 @@
+# Optional local Python icon helpers are not part of the RSC codebase.
+*.py linguist-detectable=false
