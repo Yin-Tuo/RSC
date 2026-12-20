@@ -5,6 +5,11 @@ RSC 是一款面向 Windows 的屏幕录制与截图工具，使用 Rust 和原�
 
 > A lightweight Windows screen recorder and screenshot tool built with Rust and Win32.
 
+## 下载
+
+- [下载 RSC v1.0.0（rsc.exe）](https://github.com/Yin-Tuo/RSC/releases/download/v1.0.0/rsc.exe) — Windows 10/11 x64，单文件，无需安装
+- 查看[全部 Releases](https://github.com/Yin-Tuo/RSC/releases)
+
 ## 功能特性
 
 ### 录制
