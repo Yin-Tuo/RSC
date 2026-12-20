@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="screen" x1="96" y1="120" x2="416" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE7FF"/>
+    </linearGradient>
+
+    <linearGradient id="rec" x1="344" y1="268" x2="440" y2="364" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5C7A"/>
+      <stop offset="1" stop-color="#D90429"/>
+    </linearGradient>
+
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- 透明背景：无 rect -->
+
+  <g stroke="#0EA5A4" stroke-width="10" stroke-linecap="round" opacity="0.95">
+    <path d="M64 160V104Q64 88 80 88H144"/>
+    <path d="M448 160V104Q448 88 432 88H368"/>
+    <path d="M64 304V360Q64 376 80 376H144"/>
+    <path d="M448 304V360Q448 376 432 376H368"/>
+  </g>
+
+  <rect x="96" y="120" width="320" height="220" rx="30"
+        fill="url(#screen)" stroke="#1B2A4A" stroke-width="10" filter="url(#shadow)"/>
+
+  <g fill="#6B8CFF" opacity="0.9">
+    <rect x="128" y="306" width="14" height="8" rx="4"/>
+    <rect x="152" y="306" width="14" height="8" rx="4"/>
+    <rect x="176" y="306" width="14" height="8" rx="4"/>
+  </g>
+
+  <path d="M198 186L198 270L222 248L240 286L258 278L240 242L272 240L198 186Z"
+        fill="#1B1F3B"/>
+
+  <circle cx="392" cy="316" r="48"
+          fill="url(#rec)" stroke="#FFFFFF" stroke-width="10" filter="url(#shadow)"/>
+
+  <ellipse cx="378" cy="300" rx="14" ry="8"
+           fill="#FFFFFF" opacity="0.35" transform="rotate(-25 378 300)"/>
+</svg>

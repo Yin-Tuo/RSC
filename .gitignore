@@ -1,0 +1,19 @@
+# Rust build cache and compiler intermediates
+/target/
+
+# Compiled executable and debug symbols
+*.exe
+*.pdb
+
+# Local settings, logs, backups and recordings
+*.log
+*.zip
+*.reg
+/video/
+*.mp4
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

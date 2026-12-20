@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="kb" x1="96" y1="180" x2="416" y2="370" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#DCE7FF"/>
+    </linearGradient>
+
+    <linearGradient id="hit" x1="220" y1="258" x2="252" y2="282" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF5C7A"/>
+      <stop offset="1" stop-color="#D90429"/>
+    </linearGradient>
+
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- 透明背景：无背景 rect -->
+
+  <!-- 记录日志卡片 -->
+  <g filter="url(#soft)">
+    <rect x="326" y="78" width="94" height="74" rx="18"
+          fill="#FFFFFF" stroke="#1B2A4A" stroke-width="8"/>
+    <circle cx="350" cy="104" r="8" fill="#D90429"/>
+    <rect x="366" y="99" width="32" height="9" rx="4.5" fill="#9FB6FF"/>
+    <rect x="350" y="126" width="48" height="9" rx="4.5" fill="#C9D8FF"/>
+  </g>
+
+  <!-- 键盘主体 -->
+  <rect x="96" y="180" width="320" height="190" rx="38"
+        fill="url(#kb)" stroke="#1B2A4A" stroke-width="10" filter="url(#soft)"/>
+
+  <!-- 键帽 -->
+  <g fill="#9FB6FF">
+    <!-- 第一行 -->
+    <rect x="132" y="214" width="32" height="26" rx="7"/>
+    <rect x="176" y="214" width="32" height="26" rx="7"/>
+    <rect x="220" y="214" width="32" height="26" rx="7"/>
+    <rect x="264" y="214" width="32" height="26" rx="7"/>
+    <rect x="308" y="214" width="32" height="26" rx="7"/>
+    <rect x="352" y="214" width="32" height="26" rx="7"/>
+
+    <!-- 第二行 -->
+    <rect x="132" y="254" width="32" height="26" rx="7"/>
+    <rect x="176" y="254" width="32" height="26" rx="7"/>
+    <rect x="264" y="254" width="32" height="26" rx="7"/>
+    <rect x="308" y="254" width="32" height="26" rx="7"/>
+    <rect x="352" y="254" width="32" height="26" rx="7"/>
+
+    <!-- 第三行 -->
+    <rect x="132" y="294" width="32" height="26" rx="7"/>
+    <rect x="176" y="294" width="32" height="26" rx="7"/>
+    <rect x="220" y="294" width="32" height="26" rx="7"/>
+    <rect x="264" y="294" width="80" height="26" rx="7"/>
+    <rect x="356" y="294" width="28" height="26" rx="7"/>
+  </g>
+
+  <!-- 被按下的高亮按键 -->
+  <rect x="220" y="258" width="32" height="22" rx="7"
+        fill="url(#hit)" stroke="#FFFFFF" stroke-width="4"/>
+
+  <!-- 点击波纹 -->
+  <circle cx="236" cy="269" r="28" stroke="#D90429" stroke-width="5" opacity="0.35"/>
+  <circle cx="236" cy="269" r="42" stroke="#D90429" stroke-width="4" opacity="0.16"/>
+</svg>
