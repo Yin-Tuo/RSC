@@ -12,6 +12,9 @@
 /video/
 *.mp4
 
+# Local icon-generation helper scripts (not required for building)
+/tools/
+
 # Editor and OS files
 .vscode/
 .idea/

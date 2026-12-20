@@ -170,7 +170,6 @@ src/
 ├─ platform/      Win32 封装：GDI/GDI+、窗口、托盘、注册表等
 └─ ui/            自绘界面：取景框、工具栏、摄像头、特别说明、视频转换、改键等
 assets/           图标、位图、SVG 与 Windows 资源脚本
-tools/            图标生成辅助脚本（Python，可选）
 build.rs          编译时嵌入图标资源
 Cargo.toml
 Cargo.lock
